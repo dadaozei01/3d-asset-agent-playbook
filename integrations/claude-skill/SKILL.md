@@ -15,6 +15,7 @@ Before starting 3D asset work:
 1. Read `README.md` and `docs/principles.md`.
 2. Read the workflow stage you are in under `docs/workflow/`, the matching style in `styles/`, the tool notes in `tools/<software>/` and the delivery target in `targets/`.
 3. Skim the latest case in `cases/` for what went wrong last time.
+4. For a specific technique (hollow shell, thickening, removing hidden interiors, pre-fracture cleanup...), check the method index of the companion handbook `~/3d-asset-handbook` (https://github.com/dadaozei01/3d-asset-handbook) and prefer its scripts.
 
 The playbook gives defaults, not limits. When you have a better approach, say what the playbook suggests, what you'll do instead and why, then do it.
 

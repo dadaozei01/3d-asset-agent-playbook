@@ -27,6 +27,7 @@ AI Agent 通过 MCP 操作 3D 软件制作模型时的通用思路。不绑定�
 
 ## 相关仓库
 
+- [3d-asset-handbook（3D 资产手册）](https://github.com/dadaozei01/3d-asset-handbook)：具体建模与资产处理方法，带可复用脚本，例如多部件角色的空心外壳。本仓库写通用流程，手册写具体技法。
 - [ue-ai-bridge-protocol](https://github.com/dadaozei01/ue-ai-bridge-protocol)：连接与操作 UE 的规范。资产导入 UE 之后的操作以它为准。
 
 ## 验证范围
