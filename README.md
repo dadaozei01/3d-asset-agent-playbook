@@ -23,7 +23,7 @@ AI Agent 通过 MCP 操作 3D 软件制作模型时的通用思路。不绑定�
 - 软件与工具：[Blender](tools/blender/README.md) · [AI 生成贴图：小云雀（首选，多模型）](tools/image-gen/xiaoyunque.md) · [即梦 dreamina（备用）](tools/image-gen/dreamina.md) · [接入新软件模板](tools/_template.md)
 - 交付目标：[Unreal Engine](targets/unreal.md) · [新建模板](targets/_template.md)
 - 案例：[2026-10-24 带金属边的木门](cases/2026-10-24-wooden-door.md)
-- 接入：[Claude Skill](integrations/claude-skill/SKILL.md) · [Codex / 其他 Agent 的 AGENTS.md 片段](integrations/AGENTS.snippet.md)
+- 接入：[Antigravity 配置](integrations/antigravity.md) · [Claude Skill](integrations/claude-skill/SKILL.md) · [Codex / 其他 Agent 的 AGENTS.md 片段](integrations/AGENTS.snippet.md)
 
 ## 相关仓库
 
